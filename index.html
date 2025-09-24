@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Zone</title>
+    <link rel="stylesheet" href="Anna.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Timetable Zone</h1>
+        <h2>Welcome!</h2>
+        <div class="input-group">
+            <label for="num-timetables">Number of Timetables to Generate:*</label>
+            <input type="number" id="num-timetables" min="1" value="1">
+        </div>
+        <div class="input-group">
+            <label for="class-names">Class Names (comma separated):*</label>
+            <input type="text" id="class-names" placeholder="e.g., 10A, 9B, Science Batch">
+        </div>
+        <div class="input-group">
+            <label for="num-classes">Total Classes per Day:*</label>
+            <input type="number" id="num-classes" min="1" value="6">
+        </div>
+        <div class="input-group">
+            <label for="num-days">Total Working Days:*</label>
+            <input type="number" id="num-days" min="1" value="5">
+        </div>
+        <div class="input-group">
+            <label for="subjects">Name of Subjects (comma separated):*</label>
+            <input type="text" id="subjects" placeholder="e.g., Math, Science, English, History">
+        </div>
+        <button id="generate-btn">Generate Schedules</button>
+
+        <div id="timetable-output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+body {
+    font-family:  'Arial', sans-serif;
+    background-color: #1cb5c0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 120vh;
+    margin: 2em 0;
+}
+
+.container {
+    background-color: #dec441;
+    padding: 2em;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-decoration: solid;
+    text-align: left;
+
+}
+
+h1 {
+    text-align: center;
+    color: #000000;
+    border-style: solid;
+    padding: 0%.2em;
+    background-color: #0afaca;
+    border-radius: 15px;
+}
+h2 {
+    text-align: center;
+    color: #3734a4;
+   
+}
+
+.input-group {
+    margin-bottom: 2em;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #000000;
+}
+
+input[type="number"],
+input[type="text"] {
+    width: 100%;
+    padding: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 1em;
+    background-color: #c50606;
+    color: #ffffff;
+    border: 20px;
+    border-radius: 15px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #00b371;
+}
+
+#timetable-output {
+    margin-top: 2em;
+}
+
+.timetable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.timetable th,
+.timetable td {
+    border: 1px solid #ccc;
+    padding: 0.8em;
+    text-align: center;
+}
+
+.timetable th {
+    background-color: #3700ff;
+    color: #fff;
+}
